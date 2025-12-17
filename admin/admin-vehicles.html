@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin - Manage Vehicles</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+body { background-color: #1a1a1a; color: #39ff14; }
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(57,255,20,0.4);
+    transition: all 0.3s;
+}
+.btn-neon { background-color: #39ff14; color: #1a1a1a; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="admin-home.html" style="color: #39ff14;">Admin Portal</a>
+  </div>
+</nav>
+
+<div class="container mt-5">
+    <h2>🚗 Manage Vehicles</h2>
+    <p>Add, edit, or remove vehicles from the fleet.</p>
+
+    <div class="row g-4 mt-3">
+        <div class="col-md-4">
+            <div class="card card-hover p-3 bg-dark">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Add Vehicle</h5>
+                    <p class="card-text">Register a new vehicle into the fleet.</p>
+                    <a href="#" class="btn btn-neon">Add Vehicle</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-hover p-3 bg-dark">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Edit Vehicle</h5>
+                    <p class="card-text">Update vehicle info or pricing.</p>
+                    <a href="#" class="btn btn-neon">Edit Vehicle</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card card-hover p-3 bg-dark">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Remove Vehicle</h5>
+                    <p class="card-text">Remove a vehicle from the fleet.</p>
+                    <a href="#" class="btn btn-neon">Remove Vehicle</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mt-5">
+        <a href="admin-home.html" class="btn btn-primary btn-lg">Back to Dashboard</a>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Portal - Vehicle Availability</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="index.html" style="color: #39ff14;">Customer Portal</a>
+  </div>
+</nav>
+
+<div class="container mt-5">
+    <h2 style="color: #39ff14;">Available Vehicles</h2>
+    <div class="row g-4 mt-3">
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body text-center">
+                    <div style="font-size: 3rem;">🚗</div>
+                    <h5 class="card-title mt-2">Toyota Camry 2023</h5>
+                    <p class="card-text">Sedan | 5 Seats | Automatic</p>
+                    <p class="card-text">📍 Manila Branch</p>
+                    <span class="badge badge-success">Available</span>
+                    <a href="contract-generator.html" class="btn btn-primary mt-3">Select Vehicle</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-body text-center">
+                    <div style="font-size: 3rem;">🚐</div>
+                    <h5 class="card-title mt-2">Toyota Hiace 2023</h5>
+                    <p class="card-text">Van | 12 Seats | Diesel</p>
+                    <p class="card-text">📍 Makati Branch</p>
+                    <span class="badge badge-danger">Rented</span>
+                    <button class="btn btn-secondary mt-3" disabled>Not Available</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(57, 255, 20, 0.4);
+    transition: all 0.3s;
+}
+
+.card-title {
+    color: #39ff14;
+}
+
+.card-text {
+    color: #e0e0e0;
+}
+
+.admin-container {
+    padding-bottom: 100px; /* For possible bottom nav later */
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+  <div class="container">
+    <a class="navbar-brand" href="admin-home.html" style="color: #39ff14;">Admin Portal</a>
+  </div>
+</nav>
+
+<div class="container mt-5 admin-container">
+    <h2 style="color: #39ff14;">Admin Dashboard</h2>
+    <p style="color: #e0e0e0;">Select a functionality to manage the system.</p>
+
+    <div class="row g-4 mt-3">
+        <!-- Vehicle Management -->
+        <div class="col-md-4">
+            <div class="card card-hover p-3 bg-dark">
+                <div class="card-body text-center">
+                    <h5 class="card-title">🚗 Vehicle Management</h5>
+                    <p class="card-text">Add, edit, remove vehicles, and monitor availability.</p>
+                    <a href="admin-vehicles.html" class="btn btn-success">Manage Vehicles</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reservation Approval -->
+        <div class="col-md-4">
+            <div class="card card-hover p-3 bg-dark">
+                <div class="card-body text-center">
+                    <h5 class="card-title">📋 Reservation Approval</h5>
+                    <p class="card-text">Approve or reject customer reservations and view booking history.</p>
+                    <a href="admin-reservations.html" class="btn btn-success">View Reservations</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contract Management -->
+        <div class="col-md-4">
+            <div class="card card-hover p-3 bg-dark">
+                <div class="card-body text-center">
+                    <h5 class="card-title">📝 Contract Management</h5>
+                    <p class="card-text">Generate, edit, preview, and download rental contracts.</p>
+                    <a href="admin-contracts.html" class="btn btn-success">Manage Contracts</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Maintenance Tracker -->
+        <div class="col-md-4">
+            <div class="card card-hover p-3 bg-dark">
+                <div class="card-body text-center">
+                    <h5 class="card-title">🔧 Maintenance Tracker</h5>
+                    <p class="card-text">Schedule maintenance, log inspections, and monitor vehicle status.</p>
+                    <a href="admin-maintenance.html" class="btn btn-success">Track Maintenance</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Financial Overview -->
+        <div class="col-md-4">
+            <div class="card card-hover p-3 bg-dark">
+                <div class="card-body text-center">
+                    <h5 class="card-title">💰 Financial Overview</h5>
+                    <p class="card-text">View payments, refunds, and revenue reports for the fleet.</p>
+                    <a href="admin-finance.html" class="btn btn-success">View Finances</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reporting -->
+        <div class="col-md-4">
+            <div class="card card-hover p-3 bg-dark">
+                <div class="card-body text-center">
+                    <h5 class="card-title">📊 Reporting</h5>
+                    <p class="card-text">Generate reports for vehicles, contracts, and bookings.</p>
+                    <a href="admin-report.html" class="btn btn-success">Generate Reports</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logout Button -->
+    <div class="text-center mt-5">
+        <a href="index.html" class="btn btn-primary btn-lg">Logout</a>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
